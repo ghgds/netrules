@@ -300,10 +300,11 @@ rules:
 # Unbreak
 - PROCESS-NAME,musiver.exe,ORA
 
-- RULE-SET,myrules_black,Proxy
-- RULE-SET,myrules_white,DIRECT
 - RULE-SET,myrules_ads,REJECT
 - RULE-SET,emby_black,EmbyPxy
+- RULE-SET,myrules_black,Proxy
+- RULE-SET,myrules_white,DIRECT
+
 - DOMAIN-SUFFIX,hnergy.com,QhPxy,no-resolve
 - IP-CIDR,192.168.20.0/24,QhPxy,no-resolve
 
