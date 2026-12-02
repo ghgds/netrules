@@ -1,15 +1,6 @@
 payload:
 # Emby servers Proxy
-  - DOMAIN,cf.odysseyplus.site
-  - DOMAIN,v.odysseyplus.site
-  - DOMAIN,us.odysseyplus.site
-  - DOMAIN,jp.odysseyplus.site
-  - DOMAIN,sg.odysseyplus.site
-  - DOMAIN,stream-jp.odysseyplus.site
-  - DOMAIN,stream-sg.odysseyplus.site
-  - DOMAIN,stream-us.odysseyplus.site
-  - DOMAIN-SUFFIX,jmsooo.com
-  - DOMAIN-SUFFIX,jmsuper.com
+  - DOMAIN,mini.cr18.eu.org
   - DOMAIN-SUFFIX,feiyue.lol
   - DOMAIN-SUFFIX,emby.wtf
   - DOMAIN-SUFFIX,285286.xyz
